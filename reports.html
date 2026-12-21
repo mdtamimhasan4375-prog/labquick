@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Report portal — LabQuick</title><meta name="description" content="Track your sample and open your LabQuick report with your booking reference and mobile number. Printable reports with reference ranges."><link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚗</text></svg>"></head>
+<body data-page="reports"><div id="siteHeader"></div><main>
+
+<section class="page-hero"><div class="wrap"><p class="eyebrow">Report portal</p><h1>Track &amp; open your report</h1>
+<p class="lead">Use the booking reference from your confirmation and the mobile number you booked with. No account needed.</p>
+<div class="grid c2" style="align-items:start"><form id="reportForm" class="card">
+<div class="field"><label for="rpRef">Booking reference</label><input id="rpRef" class="mono"></div>
+<div class="field"><label for="rpPhone">Mobile number</label><input id="rpPhone" inputmode="tel"></div>
+<button class="btn" type="submit">Find my report</button>
+<p class="small muted">Routine reports are ready 6–24 hours after collection. Culture reports take up to 72 hours. We SMS you the moment yours is released.</p></form>
+<div><img src="images/reports.jpg" alt="Reviewing a LabQuick report" style="width:100%;height:300px;object-fit:cover;border-radius:18px;box-shadow:var(--shadow)">
+<div class="card mt"><h3>Reading flagged values</h3><p class="muted">An <b class="flag-h">H</b> or <b class="flag-h">L</b> flag means a value sits outside its reference range. It is a prompt to talk to your doctor — not a diagnosis on its own.</p><a href="guides.html#report">Read the report guide →</a></div></div></div>
+<div id="reportResult" class="mt"></div>
+</div></section>
+
+</main><div id="siteFooter"></div><script src="app.js"></script></body></html>

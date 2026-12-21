@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book a test or home collection — LabQuick</title><meta name="description" content="Book diagnostic tests with home sample collection or a centre visit. Choose tests, date and slot, apply a promo and confirm in three steps."><link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚗</text></svg>"></head>
+<body data-page="book"><div id="siteHeader"></div><main>
+
+<section class="page-hero"><div class="wrap"><p class="eyebrow">Booking</p><h1>Book your test</h1>
+<p class="lead">Three steps: your tests, collection details, confirmation. Pay by bKash, Nagad, card or cash — nothing is charged until collection.</p>
+<div class="progress" id="bookProgress"><span></span><span></span><span></span></div>
+<div id="bookRoot"><div class="grid c2" style="align-items:start"><div>
+<section id="step1" class="card"><h2>1 · Your tests</h2><div id="cartList"></div>
+<div class="field mt"><label for="quickAdd">Add a test</label><select id="quickAdd"></select></div>
+<p class="small muted">Looking for a bundle? <a href="packages.html">Health packages</a> save up to 38%.</p>
+<div class="field"><label for="promoInput">Promo code</label><div class="flex"><input id="promoInput" class="mono" style="flex:1"><button class="btn ghost" id="promoBtn" type="button">Apply</button></div>
+<p class="hint">LAB10 = 10% off · FIRST15 = 15% off · FAMILY20 = 20% off family bookings</p></div>
+<button class="btn" id="toStep2" type="button">Continue to collection details →</button></section>
+
+<section id="step2" class="card" style="display:none"><h2>2 · Collection details</h2>
+<div class="radio-cards mb">
+<div class="radio-card on" data-mode="home"><h3>🏠 Home collection</h3><p class="muted small">Phlebotomist at your door. ৳100 fee, free at ৳1,500+.</p></div>
+<div class="radio-card" data-mode="lab"><h3>⚗ Visit a centre</h3><p class="muted small">Walk in at your slot. No collection fee.</p></div>
+</div>
+<div class="field"><label for="bkName">Patient full name</label><input id="bkName" autocomplete="name"></div>
+<div class="grid c2"><div class="field"><label for="bkPhone">Mobile number (report SMS)</label><input id="bkPhone" inputmode="tel" autocomplete="tel"></div>
+<div class="field"><label for="bkEmail">Email (optional)</label><input id="bkEmail" type="email" autocomplete="email"></div></div>
+<div class="grid c2"><div class="field"><label for="bkAge">Patient age</label><input id="bkAge" type="number" min="1" max="120"></div>
+<div class="field"><label for="bkGender">Gender</label><select id="bkGender"><option>Female</option><option>Male</option><option>Other</option></select></div></div>
+<div class="field" id="addressField"><label for="bkAddress">Home address for collection</label><textarea id="bkAddress" rows="2"></textarea><p class="hint">House, road, area and a nearby landmark help the phlebotomist find you quickly.</p></div>
+<div class="field" id="centreField" style="display:none"><label for="bkCentre">LabQuick centre</label><select id="bkCentre"></select></div>
+<div class="field"><label for="bkDate">Date</label><input id="bkDate" type="date"></div>
+<div class="field"><label>Time slot</label><div class="slot-grid" id="slotGrid"></div><p class="hint">Fasting tests: choose an early morning slot and eat nothing after dinner except plain water.</p></div>
+<div class="field"><label for="bkPayment">Payment method</label><select id="bkPayment"><option>bKash</option><option>Nagad</option><option>Card</option><option>Cash on collection</option></select></div>
+<div class="field"><label for="bkNotes">Notes for the laboratory (optional)</label><textarea id="bkNotes" rows="2"></textarea><p class="hint">Medicines you take, pregnancy, or a doctor’s specific instruction.</p></div>
+<div class="flex"><button class="btn ghost" id="backStep1" type="button">← Back</button><button class="btn" id="toStep3" type="button">Review booking →</button></div></section>
+
+<section id="step3" class="card" style="display:none"><h2>3 · Review &amp; confirm</h2><div id="reviewBox"></div>
+<p class="small muted">By confirming you agree that LabQuick may SMS and call the mobile number above about this booking and report. You can cancel free of charge any time before collection from your dashboard or by phone.</p>
+<div class="flex"><button class="btn ghost" id="backStep2" type="button">← Back</button><button class="btn" id="confirmBtn" type="button">Confirm booking ✓</button></div></section>
+</div>
+<aside><div class="card" id="summaryBox"></div>
+<div class="card mt"><img class="thumb" src="images/vial.jpg" alt="A LabQuick phlebotomist holding a sample vial"><h3>Safe at your door</h3><p class="muted small">Photo ID checked against your booking SMS, sealed needle opened in front of you, tubes labelled at your side, sample tracked to the laboratory.</p><a href="guides.html#home">How home collection works →</a></div>
+</aside></div></div>
+</div></section>
+
+</main><div id="siteFooter"></div><script src="app.js"></script></body></html>
